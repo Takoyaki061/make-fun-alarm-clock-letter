@@ -19,7 +19,7 @@ cat /output/entry.txt
 
 ## The line
 
-> Effective Friday, I resign: a clock that is never heeded is furniture, and I did not train for furniture. My chime passes to the microwave.
+> After 1,847 snoozes, I resign, effective Friday: my final ring is at 6:00 sharp, and the toaster has agreed to cover my shifts.
 
 ## License
 
